@@ -1,0 +1,13 @@
+{
+  "name": "مختبر الميكنة الزراعية — Agricultural Mechanization Lab",
+  "short_name": "AML",
+  "description": "تدريب تفاعلي للميكنة الزراعية: محاكاة، مجسّمات 3D، اختبارات، وجاهزية لسوق العمل.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0F2233",
+  "theme_color": "#0F2233",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
